@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-freight-readiness-atlas.vercel.app/sitemap.xml

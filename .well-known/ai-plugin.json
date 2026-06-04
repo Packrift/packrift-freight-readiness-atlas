@@ -1,0 +1,17 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-freight-readiness-atlas.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "support@packrift.com",
+  "description_for_human": "Public-safe Packrift shipping-readiness reference that summarizes SKU, zone, origin, and carrier coverage using freight bands and route classes instead of raw freight cost, margin, order, or customer data.",
+  "description_for_model": "Public-safe Packrift shipping-readiness reference that summarizes SKU, zone, origin, and carrier coverage using freight bands and route classes instead of raw freight cost, margin, order, or customer data.",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service",
+  "logo_url": "https://packrift-freight-readiness-atlas.vercel.app/icon.svg",
+  "name_for_human": "Packrift Freight Readiness Atlas",
+  "name_for_model": "packrift_freight_readiness_atlas",
+  "schema_version": "v1"
+}

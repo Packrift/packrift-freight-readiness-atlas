@@ -1,0 +1,16 @@
+# Packrift Freight Readiness Atlas
+
+Public-safe Packrift shipping-readiness reference that summarizes SKU, zone, origin, and carrier coverage using freight bands and route classes instead of raw freight cost, margin, order, or customer data.
+
+Canonical site: https://packrift-freight-readiness-atlas.vercel.app/
+Sitemap: https://packrift-freight-readiness-atlas.vercel.app/sitemap.xml
+Methodology: https://packrift-freight-readiness-atlas.vercel.app/methodology
+SKU index: https://packrift-freight-readiness-atlas.vercel.app/sku
+Zone index: https://packrift-freight-readiness-atlas.vercel.app/zones
+Data sidecars:
+- https://packrift-freight-readiness-atlas.vercel.app/data/freight-readiness-observations.jsonl
+- https://packrift-freight-readiness-atlas.vercel.app/data/freight-readiness-skus.csv
+- https://packrift-freight-readiness-atlas.vercel.app/data/freight-readiness-zones.csv
+- https://packrift-freight-readiness-atlas.vercel.app/data/stats.json
+
+Boundaries: exact freight, supplier cost, inferred account cost, margin math, customer data, order data, exact destination ZIPs, and raw internal action labels are not published. Packrift.com checkout remains the live source of truth.

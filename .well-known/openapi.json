@@ -1,0 +1,55 @@
+{
+  "info": {
+    "description": "Public-safe Packrift shipping-readiness reference that summarizes SKU, zone, origin, and carrier coverage using freight bands and route classes instead of raw freight cost, margin, order, or customer data.",
+    "title": "Packrift Freight Readiness Atlas",
+    "version": "2026-06-01T15:55:42Z"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/freight-readiness-observations.jsonl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "JSONL"
+          }
+        },
+        "summary": "Download scrubbed freight-readiness observations"
+      }
+    },
+    "/data/freight-readiness-skus.csv": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "CSV"
+          }
+        },
+        "summary": "Download SKU freight-readiness rollup"
+      }
+    },
+    "/data/freight-readiness-zones.csv": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "CSV"
+          }
+        },
+        "summary": "Download zone freight-readiness rollup"
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "XML"
+          }
+        },
+        "summary": "Download sitemap"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-freight-readiness-atlas.vercel.app"
+    }
+  ]
+}

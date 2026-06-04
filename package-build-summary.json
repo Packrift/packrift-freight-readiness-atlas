@@ -1,0 +1,43 @@
+{
+  "package_name": "Packrift Freight Readiness Atlas Source Package",
+  "package_prepared_at": "2026-06-04T03:13:42Z",
+  "canonical_site": "https://packrift-freight-readiness-atlas.vercel.app/",
+  "expected_github_repo": "https://github.com/Packrift/packrift-freight-readiness-atlas",
+  "source_type": "public static source package",
+  "public_counts": {
+    "freight_readiness_observations": 932,
+    "sku_pages": 69,
+    "destination_zone_pages": 10,
+    "origin_pages": 5,
+    "service_pages": 5,
+    "route_class_pages": 2,
+    "public_sitemap_urls": 118
+  },
+  "count_treatment": {
+    "github_repo_surface": 1,
+    "software_heritage_archive_surface_when_complete": 1,
+    "raw_file_url_surfaces": 0,
+    "github_api_url_surfaces": 0,
+    "readme_url_surfaces": 0,
+    "sitemap_url_surfaces": 0,
+    "static_atlas_page_surfaces": 0,
+    "freight_readiness_gateway_surfaces": 0,
+    "local_file_surfaces": 0
+  },
+  "public_boundary": "Static public snapshot only. Not a live quote, checkout total, carrier commitment, order approval system, delivery promise, or shipping-rate promise.",
+  "excluded_from_public_package": [
+    "local generator scripts",
+    "local QA receipts",
+    "Vercel project state",
+    "follow-up submission receipts",
+    "live-verification receipts",
+    "IndexNow receipts",
+    "local source paths",
+    "credentials or tokens",
+    "private commercial inputs",
+    "customer records",
+    "order records",
+    "exact destination ZIPs",
+    "internal action labels"
+  ]
+}

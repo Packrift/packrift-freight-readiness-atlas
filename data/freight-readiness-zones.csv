@@ -1,0 +1,11 @@
+zone,sku_count,origin_count,service_count,dominant_origin,dominant_service,dominant_freight_band,manual_review_rows
+0,68,1,4,northeast,USPS Ground Advantage,under-10,11
+1,69,1,5,northeast,USPS Ground Advantage,under-10,9
+2,69,1,5,southeast,USPS Ground Advantage,under-10,13
+3,69,1,5,southeast,USPS Ground Advantage,under-10,13
+4,69,1,5,central,USPS Ground Advantage,under-10,9
+5,69,1,5,central,USPS Ground Advantage,under-10,13
+6,69,1,5,central,USPS Ground Advantage,under-10,13
+7,69,1,5,south,USPS Ground Advantage,under-10,13
+8,69,1,5,south,UPS Ground Saver,10-to-25,17
+9,68,1,5,west,UPS Ground Saver,10-to-25,17

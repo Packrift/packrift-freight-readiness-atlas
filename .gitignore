@@ -1,0 +1,21 @@
+.DS_Store
+.vercel/
+.vercelignore
+vercel.json
+node_modules/
+
+# Local build and deployment helpers intentionally excluded from this source package.
+build_freight_readiness_atlas.py
+run-freight-atlas-followup-*.mjs
+
+# Verification, submission, and publication receipts are local evidence only.
+STATUS-*.md
+candidate-ledger-*.csv
+freight-atlas-followup-*.json
+freight-atlas-live-verification-*.json
+freight-atlas-agent-llmtxt-repair-*.json
+indexnow-freight-readiness-atlas-*.json
+package-validation-*.json
+github-public-readbacks-*.json
+swh-*.json
+data/local-qa.json

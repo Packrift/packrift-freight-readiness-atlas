@@ -1,0 +1,50 @@
+{
+  "box_quote_summary": {
+    "box_quote_freight_bands": {
+      "10-to-25": 3,
+      "100-to-250": 23,
+      "25-to-50": 127,
+      "250-to-500": 20,
+      "50-to-100": 69,
+      "under-10": 8
+    },
+    "box_quote_item_codes": 25,
+    "box_quote_rows": 250,
+    "box_quote_zones": 10,
+    "note": "Quote source files were used only for public-safe coverage and band summaries. Exact freight, supplier cost, inferred account cost, margin, destination ZIP, order, and customer data are not published.",
+    "ups_customer_rate_bands": {
+      "10-to-25": 21,
+      "25-to-50": 69,
+      "50-to-100": 12
+    },
+    "ups_sweep_rows": 242,
+    "ups_sweep_skus": 25,
+    "ups_sweep_zones": 10
+  },
+  "delivery_buckets": {
+    "1-to-2-days": 377,
+    "3-to-4-days": 423,
+    "5-to-6-days": 94,
+    "not-observed": 38
+  },
+  "freight_bands": {
+    "10-to-25": 269,
+    "100-to-250": 5,
+    "1000-plus": 23,
+    "25-to-50": 132,
+    "50-to-100": 83,
+    "500-to-1000": 4,
+    "under-10": 416
+  },
+  "generated_at": "2026-06-01T15:55:42Z",
+  "observations": 932,
+  "origins": 5,
+  "route_classes": {
+    "manual-review-route": 128,
+    "zone-rate-needed": 804
+  },
+  "services": 5,
+  "skus": 69,
+  "source_boundary": "Banded freight-readiness summaries only; exact cost, margin, destination ZIP, customer, order, and internal action labels are excluded.",
+  "zones": 10
+}
